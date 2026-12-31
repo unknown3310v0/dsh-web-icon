@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Web icons",
+    "description": "Shows a real website icon beside external links in chat, web-search tool results, and Markdown file previews. Tries the site's /favicon.ico, then icon.horse, DuckDuckGo, and Google S2; keeps DSH's built-in glyph when all sources fail. Icons are cached per origin and loaded only when visible. Loading contacts the linked site and, as fallback, these third-party services, which can see the domain; requests omit the page referrer, and session data is not changed."
+  }
+}

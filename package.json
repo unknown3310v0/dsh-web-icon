@@ -1,0 +1,74 @@
+{
+  "name": "dsh-web-icon",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Shows real website icons for external links in DSH chat, web-search tool results, and Markdown file previews.",
+  "license": "MIT",
+  "author": "unknown3310v0",
+  "homepage": "https://github.com/unknown3310v0/dsh-web-icon#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unknown3310v0/dsh-web-icon.git"
+  },
+  "bugs": {
+    "url": "https://github.com/unknown3310v0/dsh-web-icon/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "favicon",
+    "link-icons",
+    "web-icons"
+  ],
+  "engines": {
+    "dsh": ">=0.2.1-alpha.5 <0.5.0-0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "src",
+    "scripts",
+    "test",
+    "examples"
+  ],
+  "scripts": {
+    "build": "node scripts/build-client.mjs",
+    "test": "node scripts/build-client.mjs --check && node --test test/*.test.mjs",
+    "test:browser": "node scripts/check-theme-cascade.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-chat",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.12",
+    "jsdom": "^29.1.1"
+  }
+}

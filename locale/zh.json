@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "网页图标",
+    "description": "为聊天流、联网搜索工具结果和 Markdown 文件预览中的外部链接显示真实网站图标。按站点 /favicon.ico → icon.horse → DuckDuckGo → Google S2 依次尝试，全部失败时保留 DSH 自带图标；按 origin 缓存并仅在可见时加载。加载过程会访问目标站点，并在兜底时访问这些第三方服务（它们可见域名）；请求不发送页面 Referer，也不会改动会话数据。"
+  }
+}
